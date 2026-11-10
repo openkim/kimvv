@@ -51,10 +51,16 @@ below for examples of practical input sets.
 
 Installation
 ------------
-``kimvv`` and all requirements are available in the KIM Developer Platform (KDP) container available here: https://github.com/openkim/developer-platform
 
 ``kimvv`` is installable with ``pip install kimvv``, but it requires some non-Python rquirements to be installed first.
-These prerequisites are decribed in installation info for ``kim-tools``, the backend for ``kimvv``, here: https://kim-tools.readthedocs.io/en/stable/#doc-standalone-installation.
+At the minimum, the GNU Units (``units`` or ``gunits``) utility and the AFLOW software (``aflow``) must be installed and on ``PATH``. This is sufficient to run supported Test Drivers with
+ASE Calculators. To use KIM models, the KIM API must be installed. To use KIM models with ASE-based Test Drivers, ``kimpy`` is required. Finally, LAMMPS is required for some Test Drivers.
+
+Installation for each of these prerequisites is described here:
+https://kim-tools.readthedocs.io/en/latest/#doc-standalone-installation
+
+
+As a convenient option, ``kimvv`` and all requirements are available in the KIM Developer Platform (KDP) container available here: https://github.com/openkim/developer-platform
 
 How to cite:
 ------------
