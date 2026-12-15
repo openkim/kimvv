@@ -20,6 +20,7 @@ List of included Test Drivers:
   * GibbsFreeEnergyCrystal
   * CrystalStructureAndEnergyVsPressure
   * NPTCrystalStructure
+  * StackingFaultFccCrystal (will raise an error if input structure is not FCC)
 
 To run one of these calculations, instantiate the class with an interatomic model, which can be a KIM potential installed on your system or
 an ASE Calculator (not all Test Drivers support ASE Calculators):
