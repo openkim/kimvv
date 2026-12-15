@@ -40,6 +40,7 @@ OPENKIM_TEST_DRIVERS = {
         "lammps_command": "mpirun -np 2 lmp",
         "msd_timesteps": 1000,
     },
+"StackingFaultFccCrystal__TD_228501831190_003": {},
 }
 
 # List of URLs of development Test Drivers to test
